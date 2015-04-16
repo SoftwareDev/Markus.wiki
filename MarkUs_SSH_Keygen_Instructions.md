@@ -10,16 +10,19 @@
 ## Step 2: Add your key to your ssh-agent
 An **ssh-agent** is a tool which keeps track of your private & public key pairs and will help authenticate you when you try to establish connections.
 ___
-Start up your ssh-agent by typing this into your terminal:
-eval $(ssh-agent -s)
-Or, if that does not work try:
-ssh-agent -s
-You should see something like if the command is successful:
-Agent pid 99887
-Now add your newly generated key to the ssh-agent by running this command:
-ssh-add ~/.ssh/id_rsa
-You should see something like:
-Identity added: .../<yourUsername>/.ssh/id_rsa (.../<yourUsername>/.ssh/id_rsa)
+1. Start up your ssh-agent by typing this into your terminal:  
+`eval $(ssh-agent -s)`  
+Or, if that does not work try:  
+`ssh-agent -s`  
+You should see something like if the command is successful:  
+`Agent pid 99887`  
+2. Now add your newly generated key to the ssh-agent by running this command:  
+`ssh-add ~/.ssh/id_rsa`  
+You should see something like:  
+`Identity added: .../<yourUsername>/.ssh/id_rsa`  
+`(.../<yourUsername>/.ssh/id_rsa)`  
+
+
 
 
 Step 3: Add your public key to MarkUs
