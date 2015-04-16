@@ -8,8 +8,8 @@
 `# Your public key has been saved in .../<yourUsername>/.ssh/id_rsa.pub.`  
 
 ## Step 2: Add your key to your ssh-agent
-An ssh-agent is a tool which keeps track of your private & public key pairs and will help authenticate you when you try to establish connections.
-
+An **ssh-agent** is a tool which keeps track of your private & public key pairs and will help authenticate you when you try to establish connections.
+___
 Start up your ssh-agent by typing this into your terminal:
 eval $(ssh-agent -s)
 Or, if that does not work try:
