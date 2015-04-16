@@ -31,24 +31,21 @@ Then you can copy and paste your entire key into MarkUs:
 ![Copy paste the results of running the "cat" program on your public key and paste it in the MarkUs "Add a Key-pair" form.](http://alexgrenier.ca/MarkUs/2.png)
 
 
+***
 
-Windows instructions
-Step 1: Install Git
+# Windows instructions
+## Step 1: Install Git
 
-Download and install Git on your machine. http://git-scm.com/downloads
-Open Git bash by clicking the start menu and typing in “git bash”.
+1. Download and install Git on your machine. http://git-scm.com/downloads  
+2. Open **Git bash** by clicking the start menu and typing in “git bash”.  
+  
+**Windows 7**  
+ 
+![Search for "git bash" when you open your Start Menu in Windows 7](http://alexgrenier.ca/MarkUs/3.png)
 
-Windows 7
-
-
-
-
-
-
-
-
-Windows 8
-
+**Windows 8**  
+  
+![After pressing the Windows Key or clicking the Start button start typing "Git bash" to search for the program](http://alexgrenier.ca/MarkUs/4.png)
 
 Step 2: Generate a new SSH key for MarkUs
 
@@ -70,5 +67,4 @@ Adding your public key to MarkUs is done by visiting this page and clicking “N
 Now you can choose to upload the public key file itself (located in the hidden folder in your home directory ~/.ssh/id_rsa.pub or by executing the following commands from within your Git bash to copy and paste your public key contents.
 notepad ~/.ssh/id_rsa.pub
 Notepad will then open up and you can then copy the public key contents and paste it into Markus.
-
 
