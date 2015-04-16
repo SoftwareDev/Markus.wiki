@@ -51,7 +51,7 @@ Then you can copy and paste your entire key into MarkUs:
 1. Within the Git bash copy and paste the following text below. If you wish, you can add a label for your key pair. (ex: Laptop, School Computer, etc)  
 `ssh-keygen -t rsa -C "LABEL GOES HERE"`  
 2. Leave the default options as is and keep pressing **Enter** until you see:  
-`Your identification has been saved in .../<yourUsername>/.ssh/id_rsa.`
+`Your identification has been saved in .../<yourUsername>/.ssh/id_rsa.`  
 `# Your public key has been saved in .../<yourUsername>/.ssh/id_rsa.pub.`  
 
 ## Step 3: Add your key to your ssh-agent  
