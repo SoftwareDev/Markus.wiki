@@ -1,12 +1,13 @@
-Linux / MacOS instructions
-Step 1: Generate a new SSH key for MarkUs
+# Linux / MacOS instructions
+## Step 1: Generate a new SSH key for MarkUs
 
-Open up your Terminal and copy and paste the following text below. If you wish, you can add a label for your key pair. (ex: Laptop, School Computer, etc)
-ssh-keygen -t rsa -C "LABEL GOES HERE"	
-Leave the default options as is and keep pressing Enter until you see:
-Your identification has been saved in .../<yourUsername>/.ssh/id_rsa.
-	# Your public key has been saved in .../<yourUsername>/.ssh/id_rsa.pub.
-Step 2: Add your key to your ssh-agent
+1. Open up your Terminal and copy and paste the following text below. If you wish, you can add a label for your key pair. (ex: Laptop, School Computer, etc)  
+`ssh-keygen -t rsa -C "LABEL GOES HERE"`  
+2. Leave the default options as is and keep pressing Enter until you see:  
+`Your identification has been saved in .../<yourUsername>/.ssh/id_rsa.`  
+`# Your public key has been saved in .../<yourUsername>/.ssh/id_rsa.pub.`  
+
+## Step 2: Add your key to your ssh-agent
 An ssh-agent is a tool which keeps track of your private & public key pairs and will help authenticate you when you try to establish connections.
 
 Start up your ssh-agent by typing this into your terminal:
