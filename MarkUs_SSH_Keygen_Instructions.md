@@ -22,14 +22,13 @@ You should see something like:
 `Identity added: .../<yourUsername>/.ssh/id_rsa`  
 `(.../<yourUsername>/.ssh/id_rsa)`  
 
-
-
-
-Step 3: Add your public key to MarkUs
-Adding your public key to MarkUs is done by visiting this page and clicking “New Key Pair”
-Now you can choose to upload the public key file itself (located in the hidden folder in your home directory ~/.ssh/id_rsa.pub or by executing the following commands to copy and paste your public key contents.
-cat ~/.ssh/id_rsa.pub
-Then you can copy and paste your entire key into MarkUs
+## Step 3: Add your public key to MarkUs
+1. Adding your public key to MarkUs is done by visiting this page and clicking “**New Key Pair**”  
+2. Now you can choose to upload the public key file itself (located in the hidden folder in your home directory _**~/.ssh/id_rsa.pub**_ or by executing the following commands to copy and paste your public key contents:  
+`cat ~/.ssh/id_rsa.pub`  
+Then you can copy and paste your entire key into MarkUs:  
+![Copying the output to the clipboard from running the "cat" program on your public key](http://alexgrenier.ca/MarkUs/1.png)  
+![Copy paste the results of running the "cat" program on your public key and paste it in the MarkUs "Add a Key-pair" form.](http://alexgrenier.ca/MarkUs/2.png)
 
 
 
