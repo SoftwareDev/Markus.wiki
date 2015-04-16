@@ -65,9 +65,12 @@ You should see something like:
 `(.../<yourUsername>/.ssh/id_rsa)`  
 _**From now on, continue to use the Git bash for your Git commands on your Windows machine.**_
 
-## Step 4: Add your public key to MarkUs
-Adding your public key to MarkUs is done by visiting this page and clicking “New Key Pair”
-Now you can choose to upload the public key file itself (located in the hidden folder in your home directory ~/.ssh/id_rsa.pub or by executing the following commands from within your Git bash to copy and paste your public key contents.
-notepad ~/.ssh/id_rsa.pub
-Notepad will then open up and you can then copy the public key contents and paste it into Markus.
+## Step 4: Add your public key to MarkUs  
+
+1. Adding your public key to MarkUs is done by visiting this page and clicking “**New Key Pair**”  
+2. Now you can choose to upload the public key file itself (located in the hidden folder in your home directory _**~/.ssh/id_rsa.pub**_ or by executing the following commands from within your **Git bash** to copy and paste your public key contents:  
+`notepad ~/.ssh/id_rsa.pub`  
+Notepad will then open up and you can then copy the public key contents and paste it into Markus:
+![Copy your public key contents.](http://alexgrenier.ca/MarkUs/5.png)  
+![Paste your public key contents into MarkUs.](http://alexgrenier.ca/MarkUs/6.png)
 
